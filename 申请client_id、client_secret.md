@@ -29,3 +29,5 @@ __首次安装需要填写相关配置文件，申请 `client_id` 和 `client_se
 ![勾选权限](https://i.loli.net/2018/09/29/5baf1b07db8f3.png)
 
 获取完成后返回安装页面填写。
+
+![保存](https://image.ningkai.wang/item/origin/view/01HS36VAFZFB7AMDCSOJH2VGLXY3VSNBZE)
