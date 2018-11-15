@@ -8,5 +8,3 @@ Welcome to the OLAINDEX wiki!
 - 5.[常见问题](https://github.com/WangNingkai/OLAINDEX/wiki/5.%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 **注意：** 如果不熟悉laravel的安装过程，建议完整阅读本教程
-
-**QQ讨论交流群：946906682**
