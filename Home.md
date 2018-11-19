@@ -7,4 +7,4 @@ Welcome to the OLAINDEX wiki!
 - 4.[其它](https://github.com/WangNingkai/OLAINDEX/wiki/4.%E5%85%B6%E4%BB%96)
 - 5.[常见问题](https://github.com/WangNingkai/OLAINDEX/wiki/5.%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
-**注意：** 如果不熟悉laravel的安装过程，建议完整阅读本教程
+**注意：** 如果不熟悉 `laravel` 的安装过程，建议完整阅读本教程
