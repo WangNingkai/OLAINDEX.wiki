@@ -1,3 +1,13 @@
+## 测试公共client配置
+
+**redirect_uri:** `https://olaindex.ningkai.wang`
+
+**client_id:** `e704ef00-c552-421d-a521-e47ee321220e`
+
+**client_secret:** `M2kRFM2^KNVMl8__*J(N;e;b5Iz>_B&SK(Lj7c`
+
+**密钥期限有限，建议个人自主申请。**
+
 ## 应用回调地址
 
 - 非中转域名回调，必须是 `https` 协议，格式一般为 `https://your.domain/oauth` 所以配置服务器需要为域名添加 `SSL`，否则无法生效。
