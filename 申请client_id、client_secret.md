@@ -1,4 +1,4 @@
-## 回调地址
+## 应用回调地址
 
 - 非中转域名回调，必须是 `https` 协议，格式一般为 `https://your.domain/oauth` 所以配置服务器需要为域名添加 `SSL`，否则无法生效。
 
@@ -6,7 +6,7 @@
 
 - 本地回调，默认 `http://localhost:8000/oauth`。
 
-## 世纪互联版
+## 世纪互联版client_id、client_secret申请
 
 **初始安装页面一键申请方法与世纪互联申请方法不兼容，需要单独到Azure申请。(参考[issue 40](https://github.com/WangNingkai/OLAINDEX/issues/40))**
 
@@ -18,21 +18,21 @@
 **申请密钥建议使用个人账号注册应用，使用企业账号绑定网盘，同一账号申请可能会导致登录异常**
 
 
-#### 安装
+### 安装
 
 ![install](https://i.loli.net/2018/10/27/5bd46f7f160a6.png)
 
-#### 获取密钥
+### 获取密钥
 
 ![secret](https://i.loli.net/2018/10/27/5bd47070cd1b0.png)
 
-#### 获取id
+### 获取id
 
 
 ![id](https://i.loli.net/2018/10/27/5bd470721f1a3.png)
 
 
-#### 填写提交即可
+### 填写提交即可
 
 ![submit](https://i.loli.net/2018/10/27/5bd470719602a.png)
 
