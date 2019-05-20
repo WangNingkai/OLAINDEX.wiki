@@ -6,7 +6,6 @@
 
 **client_secret:** `M2kRFM2^KNVMl8__*J(N;e;b5Iz>_B&SK(Lj7c`
 
-**密钥期限有限，建议个人自主申请。**
 
 ## 应用回调地址
 
