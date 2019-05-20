@@ -2,9 +2,15 @@
 
 **redirect_uri:** `https://olaindex.ningkai.wang`
 
+--- 
 **client_id:** `e704ef00-c552-421d-a521-e47ee321220e`
 
 **client_secret:** `M2kRFM2^KNVMl8__*J(N;e;b5Iz>_B&SK(Lj7c`
+
+---
+**client_id:** `2539c0f7-e089-4ae6-9032-b29bb385f69c`
+
+**client_secret:** `IhxA?4Q6qld=-:6HMGGASku0T3HC5W?/`
 
 
 ## 应用回调地址
